@@ -4,9 +4,14 @@ import shutil
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / 'dist'
-FILES = ['index.html', '404.html', 'access/index.html', 'brief/index.html',
-         'privacy/index.html', 'favicon.svg', 'site.webmanifest', 'robots.txt',
-         'sitemap.xml', '_headers']
+PAGES = ('index', '404', 'about', 'contact', 'networks', 'privacy', 'services',
+         'thanks', 'tools', 'websites', 'work')
+FILES = ['access/index.html', 'brief/index.html', 'workspace-privacy/index.html',
+         'favicon.svg', 'favicon.ico', 'site.webmanifest', 'robots.txt', 'sitemap.xml',
+         'style.css', 'site.js', '_headers', '_redirects']
+for prefix in ('', 'es/', 'vi/'):
+    FILES.append(prefix + 'messages.js')
+    FILES.extend(prefix + page + '.html' for page in PAGES)
 if DIST.exists():
     shutil.rmtree(DIST)
 DIST.mkdir()
@@ -15,7 +20,7 @@ for name in FILES:
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT / name, target)
 for source in (ROOT / 'assets').rglob('*'):
-    if source.is_file() and source.suffix in {'.css', '.js', '.woff', '.webp', '.avif', '.jpg', '.txt'}:
+    if source.is_file() and source.suffix in {'.css', '.js', '.woff', '.webp', '.avif', '.jpg', '.txt', '.woff2', '.svg', '.png', '.jpeg'}:
         target = DIST / source.relative_to(ROOT)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, target)

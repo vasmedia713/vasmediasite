@@ -1,2 +1,192 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://vasmedia.net/</loc></url><url><loc>https://vasmedia.net/privacy/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vasmedia.net/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/services"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/services"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/websites</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/websites"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/websites"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/websites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/websites"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/tools"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/tools"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/tools"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/tools"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/networks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/networks"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/networks"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/networks"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/networks"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/work"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/work"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/about"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/about"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/contact"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/contact"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/privacy"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/services"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/services"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/websites</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/websites"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/websites"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/websites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/websites"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/tools"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/tools"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/tools"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/tools"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/networks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/networks"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/networks"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/networks"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/networks"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/work"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/work"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/about"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/about"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/contact"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/contact"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/vi/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/privacy"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/services"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/services"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/websites</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/websites"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/websites"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/websites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/websites"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/tools"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/tools"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/tools"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/tools"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/networks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/networks"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/networks"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/networks"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/networks"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/work"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/work"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/about"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/about"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/contact"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/contact"/>
+  </url>
+  <url>
+    <loc>https://vasmedia.net/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vasmedia.net/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vasmedia.net/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vasmedia.net/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vasmedia.net/privacy"/>
+  </url>
+</urlset>
