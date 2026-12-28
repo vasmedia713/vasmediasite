@@ -1,6 +1,6 @@
 # Vasquez Digital
 
-The public site at https://vasmedia.net serves English at the root, Southern Vietnamese under /vi/ and Spanish under /es/. Each language has 11 pages. The client portal remains available at /access/ and the project brief at /brief/.
+The public site at https://vasquezdigitalhtx.com serves English at the root, Southern Vietnamese under /vi/ and Spanish under /es/. Each language has 11 pages. The client portal remains available at /access/ and the project brief at /brief/.
 
 ## Run and build
 

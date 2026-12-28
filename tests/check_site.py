@@ -53,7 +53,7 @@ for path in PUBLIC:
         if path.name not in ('404.html','thanks.html'):
             prefix = '' if locale == 'en' else locale + '/'
             slug = '' if path.stem == 'index' else path.stem
-            if not page.find('link',rel='canonical',href='https://vasmedia.net/'+prefix+slug):errors.append(f'{path}: incorrect canonical URL')
+            if not page.find('link',rel='canonical',href='https://vasquezdigitalhtx.com/'+prefix+slug):errors.append(f'{path}: incorrect canonical URL')
     if not page.find('link',rel='icon'):errors.append(f'{path}: missing favicon')
 manifest=json.loads((ROOT/'site.webmanifest').read_text(encoding='utf-8'))
 assert manifest['name']=='Vasquez Digital Solutions'
