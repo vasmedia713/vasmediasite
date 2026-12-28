@@ -24,7 +24,7 @@ nav [aria-current]{color:#a4360a;text-decoration:underline}
 .scene{display:block;width:100%;height:auto}
 section{padding:0 6% 20px}
 .bio{justify-content:flex-start;gap:5%;margin:18px 0}
-.bio img{width:23%;height:auto;border-radius:50%;background:#fff4df}
+.bio img{width:26%;height:auto;border:3px solid #fffaf0;outline:1px solid #664731;box-shadow:3px 3px #bd4e1a;transform:rotate(-2deg)}
 h1{font:400 clamp(30px,9vw,43px)/1.2 Anton,sans-serif;text-transform:uppercase;margin:0}
 p{margin:4px 0 0;color:#923608;font-weight:750;font-size:15px}
 .save{background:#ac3910;color:white;text-decoration:none;justify-content:center;gap:10px;font-weight:800;padding:14px;border-radius:5px;font-size:18px}
