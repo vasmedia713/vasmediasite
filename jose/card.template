@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jose Vasquez · Vasquez Digital · Houston</title>
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="/favicon.svg">
+<script src="/language.js"></script>
+<style>
+@font-face{font-family:DM;src:url(/assets/dm-sans.woff2);font-weight:100 1000;font-display:swap}
+@font-face{font-family:Anton;src:url(/assets/anton.woff2);font-display:swap}
+@font-face{font-family:VN;src:url(/assets/inter-vietnamese.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#241c19;color:#241b18;font:16px/1.4 DM,VN,sans-serif}
+main{max-width:470px;margin:clamp(0px,calc(50vw - 235px),40px) auto;background:#fff4df;box-shadow:0 18px 50px #11070366}
+a{color:inherit;text-underline-offset:4px}
+header,.bio,nav,.save,footer,.links a{display:flex;align-items:center;justify-content:space-between}
+header{padding:16px 5%;border-bottom:4px solid #bf481d}
+header img{display:block;width:min(50vw,230px);height:auto}
+nav{font-size:14px;font-weight:800}
+nav a{padding:10px 6px;text-decoration:none}
+nav [aria-current]{color:#a4360a;text-decoration:underline}
+.scene{display:block;width:100%;height:auto}
+section{padding:0 6% 20px}
+.bio{justify-content:flex-start;gap:5%;margin:18px 0}
+.bio img{width:23%;height:auto;border-radius:50%;background:#fff4df}
+h1{font:400 clamp(30px,9vw,43px)/1.2 Anton,sans-serif;text-transform:uppercase;margin:0}
+p{margin:4px 0 0;color:#923608;font-weight:750;font-size:15px}
+.save{background:#ac3910;color:white;text-decoration:none;justify-content:center;gap:10px;font-weight:800;padding:14px;border-radius:5px;font-size:18px}
+.save:hover{background:#822607}
+footer{padding:15px 0;font-weight:700;gap:10px;text-align:center}
+footer a{padding:7px 0;overflow-wrap:anywhere}
+.links a{border-top:1px solid #cfb99f;padding:13px 0;font-weight:650;text-decoration:none;gap:10px}
+.links a:after{content:'↗';color:#993909;font-size:19px}
+.links a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #156f97;outline-offset:2px}
+@media(max-width:380px){footer{flex-direction:column;gap:0;padding:9px 0}}
+</style>
+</head>
+<body><main>
+<header><a href="$base/"><img src="/assets/logo.svg" alt="Vasquez Digital" width="1266" height="180"></a>
+<nav aria-label="$language"><a href="/jose" lang="en" class="en">EN</a><a href="/es/jose" lang="es" class="es">ES</a><a href="/vi/jose" lang="vi" class="vi">VI</a></nav></header>
+<img class="scene" src="/assets/street.webp" width="2172" height="724" alt="">
+<section>
+<div class="bio"><img src="/assets/jose.jpeg" alt="" width="1254" height="1254"><div><h1>Jose Vasquez</h1><p>$role · Houston, TX</p></div></div>
+<a class="save" href="/jose/Jose-Vasquez.vcf"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M19 7v8m-4-4h8"/></svg>$save</a>
+<footer><a href="tel:+17133770841">713-377-0841</a><a href="mailto:$email">$email</a></footer>
+<div class="links"><a href="$base/websites">$web</a><a href="$base/tools">$apps</a><a href="$base/networks">$it</a><a href="$base/work">$work</a><a href="$base/contact">$quote</a></div>
+</section></main></body></html>

@@ -4,3 +4,8 @@
   X-Robots-Tag: noindex, nofollow
 /workspace-privacy/*
   X-Robots-Tag: noindex, follow
+
+/jose/Jose-Vasquez.vcf
+  Content-Type: text/vcard; charset=utf-8
+  Content-Disposition: inline; filename="Jose-Vasquez.vcf"
+  Cache-Control: no-cache

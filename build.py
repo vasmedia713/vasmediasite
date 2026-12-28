@@ -1,6 +1,7 @@
 """Build a dependency-free static distribution from an explicit public allowlist."""
 from pathlib import Path
 import shutil
+from jose.render import build_card
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / 'dist'
@@ -15,6 +16,7 @@ for prefix in ('', 'es/', 'vi/'):
 if DIST.exists():
     shutil.rmtree(DIST)
 DIST.mkdir()
+build_card(DIST)
 for name in FILES:
     target = DIST / name
     target.parent.mkdir(parents=True, exist_ok=True)
