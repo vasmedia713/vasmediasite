@@ -8,7 +8,7 @@ PAGES = ('index', '404', 'about', 'contact', 'networks', 'privacy', 'services',
          'thanks', 'tools', 'websites', 'work')
 FILES = ['access/index.html', 'brief/index.html', 'workspace-privacy/index.html',
          'favicon.svg', 'favicon.ico', 'site.webmanifest', 'robots.txt', 'sitemap.xml',
-         'style.css', 'site.js', '_headers', '_redirects']
+         'style.css', 'language.js', 'site.js', '_headers', '_redirects']
 for prefix in ('', 'es/', 'vi/'):
     FILES.append(prefix + 'messages.js')
     FILES.extend(prefix + page + '.html' for page in PAGES)
